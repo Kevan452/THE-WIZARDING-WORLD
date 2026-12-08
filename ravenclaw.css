@@ -1,0 +1,406 @@
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d18;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+
+header {
+    background: #050914;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #a87943;
+}
+
+header h2 {
+    color: #c49a61;
+    letter-spacing: 4px;
+    font-size: 22px;
+}
+
+.back-btn {
+    color: #c49a61;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    color: white;
+}
+
+
+/* HERO SECTION */
+
+.ravenclaw-hero {
+    height: 85vh;
+    background:
+        linear-gradient(rgba(0, 5, 20, 0.45), rgba(0, 5, 20, 0.85)),
+        url("images/ravenclaw-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    color: #c49a61;
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #e3e7f0;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.explore-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    border: 1px solid #c49a61;
+    color: #c49a61;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #c49a61;
+    color: #080d18;
+}
+
+
+/* INTRODUCTION */
+
+.ravenclaw-section {
+    padding: 90px 12%;
+    text-align: center;
+}
+
+.ravenclaw-section h1 {
+    color: #c49a61;
+    font-size: 35px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.intro-text {
+    color: #c2c9d8;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 900px;
+    margin: auto;
+}
+
+
+/* HOUSE INFORMATION */
+
+.ravenclaw-info {
+    padding: 80px 10%;
+    background: #0e1729;
+    text-align: center;
+}
+
+.ravenclaw-info h1 {
+    color: #c49a61;
+    font-size: 35px;
+    letter-spacing: 4px;
+    margin-bottom: 45px;
+}
+
+.info-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.info-box {
+    background: #111f37;
+    padding: 30px 20px;
+    border: 1px solid #354c70;
+    transition: 0.3s;
+}
+
+.info-box:hover {
+    transform: translateY(-8px);
+    border-color: #c49a61;
+}
+
+.info-box h3 {
+    color: #c49a61;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.info-box p {
+    color: #dce4f2;
+    font-size: 16px;
+}
+
+
+/* HOUSE CHARACTERISTICS */
+
+.ravenclaw-traits {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.ravenclaw-traits h1 {
+    color: #c49a61;
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 45px;
+}
+
+.traits-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.trait-box {
+    background: #111a2c;
+    padding: 35px 20px;
+    border-bottom: 3px solid #c49a61;
+    transition: 0.3s;
+}
+
+.trait-box:hover {
+    transform: translateY(-8px);
+    background: #172641;
+}
+
+.trait-box h3 {
+    color: #c49a61;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.trait-box p {
+    color: #c2c9d8;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+
+/* FAMOUS RAVENCLAWS */
+
+.ravenclaw-famous {
+    padding: 90px 8%;
+    background: #0e1729;
+    text-align: center;
+}
+
+.ravenclaw-famous h1 {
+    color: #c49a61;
+    font-size: 35px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #aebbd0;
+    margin-bottom: 45px;
+}
+
+.famous-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.famous-card {
+    background: #111f37;
+    border: 1px solid #354c70;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.famous-card:hover {
+    transform: translateY(-10px);
+    border-color: #c49a61;
+}
+
+.famous-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.famous-card h3 {
+    color: #c49a61;
+    padding: 20px 10px 10px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.famous-card p {
+    color: #c2c9d8;
+    padding: 0 15px 25px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* COMMON ROOM */
+
+.ravenclaw-common {
+    padding: 90px 15%;
+    text-align: center;
+}
+
+.ravenclaw-common h1 {
+    color: #c49a61;
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.ravenclaw-common p {
+    color: #c2c9d8;
+    font-size: 16px;
+    line-height: 2;
+}
+
+
+/* LEGACY */
+
+.ravenclaw-legacy {
+    background: #111f37;
+    padding: 90px 15%;
+    text-align: center;
+}
+
+.ravenclaw-legacy h1 {
+    color: #c49a61;
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.ravenclaw-legacy p {
+    color: #c2c9d8;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.ravenclaw-legacy h2 {
+    color: #c49a61;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #050914;
+    padding: 35px 20px;
+    text-align: center;
+    border-top: 1px solid #354c70;
+}
+
+footer p {
+    color: #9baac2;
+    margin-bottom: 12px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+footer a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #c49a61;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .info-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .traits-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .famous-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+        letter-spacing: 4px;
+    }
+
+    .hero-content p {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .ravenclaw-section h1,
+    .ravenclaw-info h1,
+    .ravenclaw-traits h1,
+    .ravenclaw-famous h1,
+    .ravenclaw-common h1,
+    .ravenclaw-legacy h1 {
+        font-size: 26px;
+    }
+
+    .info-container,
+    .traits-container,
+    .famous-container {
+        grid-template-columns: 1fr;
+    }
+
+    .ravenclaw-legacy h2 {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+}

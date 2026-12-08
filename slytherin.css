@@ -1,0 +1,361 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080b09;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+
+header {
+    background: #101713;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #244c37;
+}
+
+header h1 {
+    color: #bfcac3;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.back-btn {
+    color: #a8c8b2;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    color: white;
+}
+
+
+/* HERO SECTION */
+
+.slytherin-hero {
+    min-height: 600px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.9)),
+        url("images/slytherin-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: flex-end;
+
+    padding: 70px 10%;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-content h2 {
+    color: #25865b;
+    font-size: 65px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 10px black;
+}
+
+.hero-content h3 {
+    color: #c5d0ca;
+    font-size: 22px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+
+/* GENERAL SECTIONS */
+
+.slytherin-section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.slytherin-section > h2 {
+    color: #25865b;
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+
+/* INTRODUCTION */
+
+.slytherin-section > p {
+    max-width: 1000px;
+    margin: auto;
+    color: #aaa;
+    font-size: 17px;
+    line-height: 2;
+}
+
+
+/* HOUSE INFORMATION */
+
+.slytherin-info-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.slytherin-info-box {
+    background: #121a15;
+    padding: 30px 20px;
+    border: 1px solid #244c37;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.slytherin-info-box:hover {
+    transform: translateY(-7px);
+    border-color: #bfcac3;
+}
+
+.slytherin-info-box h3 {
+    color: #bfcac3;
+    font-size: 17px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.slytherin-info-box p {
+    color: #ddd;
+    font-size: 16px;
+}
+
+
+/* HOUSE CHARACTERISTICS */
+
+.trait-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.trait-card {
+    background: #121a15;
+    padding: 30px 20px;
+    border-bottom: 3px solid #25865b;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.trait-card:hover {
+    transform: translateY(-8px);
+    background: #17251c;
+}
+
+.trait-card h3 {
+    color: #bfcac3;
+    font-size: 19px;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.trait-card p {
+    color: #aaa;
+    line-height: 1.7;
+}
+
+
+/* FAMOUS MEMBERS */
+
+.section-intro {
+    color: #aaa;
+    margin-bottom: 45px;
+    line-height: 1.8;
+}
+
+.member-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.member-card {
+    background: #121a15;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #244c37;
+    transition: 0.3s;
+}
+
+.member-card:hover {
+    transform: translateY(-8px);
+    border-color: #25865b;
+}
+
+.member-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+.member-card h3 {
+    color: #bfcac3;
+    font-size: 17px;
+    letter-spacing: 1px;
+    margin: 22px 10px 12px;
+}
+
+.member-card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 0 15px 25px;
+}
+
+
+/* HOUSE LEGACY */
+
+.slytherin-legacy {
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+        url("images/slytherin-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    text-align: center;
+    padding: 90px 10%;
+}
+
+.slytherin-legacy h2 {
+    color: #bfcac3;
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.slytherin-legacy p {
+    color: #ddd;
+    max-width: 900px;
+    margin: auto;
+    line-height: 2;
+    font-size: 17px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #101713;
+    padding: 35px;
+    text-align: center;
+    border-top: 1px solid #244c37;
+}
+
+footer p {
+    color: #bfcac3;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+footer a {
+    color: #aaa;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #bfcac3;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .member-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trait-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .slytherin-info-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 16px;
+    }
+
+    .slytherin-hero {
+        min-height: 450px;
+        padding: 45px 7%;
+    }
+
+    .hero-content h2 {
+        font-size: 38px;
+    }
+
+    .hero-content h3 {
+        font-size: 16px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .slytherin-section {
+        padding: 55px 6%;
+    }
+
+    .slytherin-section > h2 {
+        font-size: 27px;
+    }
+
+    .slytherin-info-container,
+    .trait-container,
+    .member-container {
+        grid-template-columns: 1fr;
+    }
+
+    .member-card img {
+        height: 350px;
+    }
+
+    .slytherin-legacy h2 {
+        font-size: 27px;
+    }
+
+}

@@ -1,0 +1,333 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+
+header {
+    background: #111;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+}
+
+header h1 {
+    color: #e4c27a;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.back-btn {
+    color: #e4c27a;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.back-btn:hover {
+    color: white;
+}
+
+
+/* HERO SECTION */
+
+.houses-hero {
+    min-height: 550px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.85)),
+        url("images/hogwarts-houses.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-content h2 {
+    color: #e4c27a;
+    font-size: 45px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background: #e4c27a;
+    color: #111;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+
+/* INTRODUCTION */
+
+.houses-intro {
+    max-width: 1000px;
+    margin: 80px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.houses-intro h2 {
+    color: #e4c27a;
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.houses-intro p {
+    color: #aaa;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+
+/* HOUSES SECTION */
+
+.houses-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.houses-section > h2 {
+    color: #e4c27a;
+    font-size: 38px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #aaa;
+    margin-bottom: 50px;
+}
+
+
+/* HOUSES GRID */
+
+.houses-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+
+/* HOUSE CARDS */
+
+.house-card {
+    background: #151515;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    border: 1px solid #333;
+    transition: 0.4s;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.house-card:hover {
+    transform: translateY(-10px);
+    border-color: #e4c27a;
+}
+
+
+/* HOUSE IMAGES */
+
+.house-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* HOUSE INFORMATION */
+
+.house-info {
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.house-info h3 {
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.house-motto {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.house-info > p:not(.house-motto) {
+    color: #aaa;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+/* HOUSE COLOURS */
+
+.gryffindor h3,
+.gryffindor .house-motto {
+    color: #c62828;
+}
+
+.slytherin h3,
+.slytherin .house-motto {
+    color: #2e9b69;
+}
+
+.ravenclaw h3,
+.ravenclaw .house-motto {
+    color: #4b83c5;
+}
+
+.hufflepuff h3,
+.hufflepuff .house-motto {
+    color: #e4c27a;
+}
+
+
+/* HOUSE BUTTON */
+
+.house-btn {
+    display: inline-block;
+    margin-top: auto;
+    padding: 13px 20px;
+    background: #e4c27a;
+    color: #111;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.house-btn:hover {
+    background: white;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #111;
+    padding: 35px;
+    margin-top: 80px;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+footer p {
+    color: #e4c27a;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+footer a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #e4c27a;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .houses-container {
+        grid-template-columns: 1fr;
+    }
+
+    .house-card img {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 16px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .houses-intro h2 {
+        font-size: 27px;
+    }
+
+    .houses-section > h2 {
+        font-size: 28px;
+    }
+
+    .house-card img {
+        height: 250px;
+    }
+
+    .house-info {
+        padding: 22px;
+    }
+
+}
